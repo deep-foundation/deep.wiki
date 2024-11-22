@@ -1,5 +1,3 @@
-Welcome to the deep wiki!
-
 # 🏠 Deep Ecosystem Projects
 
 ## 📊 Project Overview & Costs
